@@ -1,3 +1,5 @@
+**用来从bed文件中随机挑选出来一部分出来**
+
 **使用方法：**
 
 > selectBed.py -b bedfile -o outputfile -key keyword -n number
